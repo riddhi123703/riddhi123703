@@ -12,11 +12,11 @@
 ## 💫 About Me
 
 <p align="left">
-- 🔭 I’m currently working on <strong>Web Development</strong><br>
-- 👯 I’m looking to collaborate on <strong>Open-source MERN projects</strong><br>
-- 🌱 I’m currently learning <strong>TypeScript, Next.js & System Design</strong><br>
-- 💬 Ask me about <strong>React, Node.js, APIs, UI/UX</strong><br>
-- ⚡ Fun fact: <strong>I break things just to learn how to fix them 😄</strong>
+🔭 I’m currently working on <strong>Web Development</strong><br>
+👯 I’m looking to collaborate on <strong>Open-source MERN projects</strong><br>
+🌱 I’m currently learning <strong>TypeScript, Next.js & System Design</strong><br>
+💬 Ask me about <strong>React, Node.js, APIs, UI/UX</strong><br>
+⚡ Fun fact: <strong>I break things just to learn how to fix them 😄</strong>
 </p>
 
 ## 🛠 Tech Stack 
